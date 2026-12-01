@@ -80,13 +80,48 @@
   <section class="section testimonials" id="testimonials">
     <div class="container">
       <h2 class="section-title light">Testimonials</h2>
-      <img class="testimonial-avatar" src="https://picsum.photos/seed/illdy-mike/200/200" alt="Mike Muller">
-      <blockquote class="testimonial-quote">
-        "Awesome theme with great design and awesome support. If you don't know how to code your own WordPress theme, but you still want a good-looking website for your business, Illdy might be exactly what you need. It's a slick theme with a lot of of features to choose from."
-      </blockquote>
-      <p class="testimonial-name">Mike Muller</p>
-      <div class="dots">
-        <span class="active"></span><span></span><span></span><span></span>
+      <!-- слайдер без JS: прихований radio + label-крапки, слайд вибирається селектором :checked -->
+      <div class="slider">
+        <input type="radio" name="testimonial" id="slide-1" class="slide-radio" checked>
+        <input type="radio" name="testimonial" id="slide-2" class="slide-radio">
+        <input type="radio" name="testimonial" id="slide-3" class="slide-radio">
+        <input type="radio" name="testimonial" id="slide-4" class="slide-radio">
+        <div class="slides">
+          <div class="slide">
+            <img class="testimonial-avatar" src="https://picsum.photos/seed/illdy-mike/200/200" alt="Mike Muller">
+            <blockquote class="testimonial-quote">
+              "Awesome theme with great design and awesome support. If you don't know how to code your own WordPress theme, but you still want a good-looking website for your business, Illdy might be exactly what you need. It's a slick theme with a lot of of features to choose from."
+            </blockquote>
+            <p class="testimonial-name">Mike Muller</p>
+          </div>
+          <div class="slide">
+            <img class="testimonial-avatar" src="https://picsum.photos/seed/illdy-anna/200/200" alt="Anna Brown">
+            <blockquote class="testimonial-quote">
+              "Clean code, fast loading and a design that looks great on every screen. We launched our company website in one weekend and our clients love it."
+            </blockquote>
+            <p class="testimonial-name">Anna Brown</p>
+          </div>
+          <div class="slide">
+            <img class="testimonial-avatar" src="https://picsum.photos/seed/illdy-david/200/200" alt="David Clark">
+            <blockquote class="testimonial-quote">
+              "The one-page layout is simple to customize. Every section is clear and well structured, so adding our own content took just a few minutes."
+            </blockquote>
+            <p class="testimonial-name">David Clark</p>
+          </div>
+          <div class="slide">
+            <img class="testimonial-avatar" src="https://picsum.photos/seed/illdy-sofia/200/200" alt="Sofia Martin">
+            <blockquote class="testimonial-quote">
+              "Beautiful typography and colors out of the box. It is exactly the modern and minimal look we wanted for our small design studio."
+            </blockquote>
+            <p class="testimonial-name">Sofia Martin</p>
+          </div>
+        </div>
+        <div class="dots">
+          <label for="slide-1"><span class="visually-hidden">Відгук 1</span></label>
+          <label for="slide-2"><span class="visually-hidden">Відгук 2</span></label>
+          <label for="slide-3"><span class="visually-hidden">Відгук 3</span></label>
+          <label for="slide-4"><span class="visually-hidden">Відгук 4</span></label>
+        </div>
       </div>
     </div>
   </section>

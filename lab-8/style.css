@@ -330,18 +330,64 @@ a {
   gap: 10px;
 }
 
-.dots span {
+/* слайдер відгуків: стрічка слайдів зсувається на 100% за кожен вибраний radio */
+.slider {
+  overflow: hidden;
+}
+
+.slide-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  flex: 0 0 100%;
+  padding-bottom: 14px; /* місце для «хвостика» цитати */
+}
+
+#slide-2:checked ~ .slides {
+  transform: translateX(-100%);
+}
+
+#slide-3:checked ~ .slides {
+  transform: translateX(-200%);
+}
+
+#slide-4:checked ~ .slides {
+  transform: translateX(-300%);
+}
+
+.dots label {
   width: 9px;
   height: 9px;
   border-radius: 50%;
   background-color: #fff;
   opacity: 0.6;
+  cursor: pointer;
 }
 
-.dots span.active {
+.dots label:hover {
+  opacity: 1;
+}
+
+#slide-1:checked ~ .dots label[for="slide-1"],
+#slide-2:checked ~ .dots label[for="slide-2"],
+#slide-3:checked ~ .dots label[for="slide-3"],
+#slide-4:checked ~ .dots label[for="slide-4"] {
   opacity: 1;
   background-color: transparent;
   border: 2px solid #fff;
+}
+
+.slide-radio:focus-visible ~ .dots {
+  outline: 2px dashed #fff;
+  outline-offset: 6px;
 }
 
 /* ===== Колонки ===== */
