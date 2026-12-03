@@ -654,6 +654,19 @@ a {
     cursor: pointer;
   }
 
+  /* checkbox прихований візуально, але доступний з клавіатури (Tab + пробіл) */
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .menu-toggle:focus-visible + .burger {
+    outline: 2px dashed #fff;
+    outline-offset: 4px;
+  }
+
   .menu {
     display: none;
     position: absolute;

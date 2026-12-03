@@ -17,10 +17,10 @@
     <nav class="navbar container">
       <a href="#home" class="logo">illdy</a>
       <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger"><i class="fa-solid fa-bars"></i><span class="visually-hidden">Меню</span></label>
+      <label for="menu-toggle" class="burger"><i class="fa-solid fa-bars"></i><span class="visually-hidden" lang="uk">Меню</span></label>
       <ul class="menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#projects">Portfolio</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#news">Blog</a></li>
@@ -38,6 +38,8 @@
       </div>
     </div>
   </header>
+
+  <main>
 
   <!-- ===== ABOUT ===== -->
   <section class="section about" id="about">
@@ -117,10 +119,10 @@
           </div>
         </div>
         <div class="dots">
-          <label for="slide-1"><span class="visually-hidden">Відгук 1</span></label>
-          <label for="slide-2"><span class="visually-hidden">Відгук 2</span></label>
-          <label for="slide-3"><span class="visually-hidden">Відгук 3</span></label>
-          <label for="slide-4"><span class="visually-hidden">Відгук 4</span></label>
+          <label for="slide-1"><span class="visually-hidden" lang="uk">Відгук 1</span></label>
+          <label for="slide-2"><span class="visually-hidden" lang="uk">Відгук 2</span></label>
+          <label for="slide-3"><span class="visually-hidden" lang="uk">Відгук 3</span></label>
+          <label for="slide-4"><span class="visually-hidden" lang="uk">Відгук 4</span></label>
         </div>
       </div>
     </div>
@@ -211,9 +213,9 @@
             <p class="role">Web Designer</p>
             <p>Creative, detail-oriented, always focused.</p>
             <div class="socials">
-              <a href="#team" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-              <a href="#team" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-              <a href="#team" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://x.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
           </div>
         </div>
@@ -224,9 +226,9 @@
             <p class="role">SEO Specialist</p>
             <p>Curious, tech geek and gets serious when it comes to work.</p>
             <div class="socials">
-              <a href="#team" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-              <a href="#team" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-              <a href="#team" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://x.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
           </div>
         </div>
@@ -237,9 +239,9 @@
             <p class="role">Developer</p>
             <p>Enthusiastic, passionate with great sense of humor.</p>
             <div class="socials">
-              <a href="#team" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-              <a href="#team" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-              <a href="#team" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://x.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
           </div>
         </div>
@@ -262,23 +264,25 @@
           <span>E-mail: contact@site.com<br>Phone: (555) 555-5555</span>
         </div>
         <div class="contact-socials">
-          <a href="#contact" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
 
       <form class="contact-form" action="#" onsubmit="return false;">
         <div class="form-row">
-          <label>Your Name (required)<input type="text" required></label>
-          <label>Your Email (required)<input type="email" required></label>
-          <label>Subject<input type="text"></label>
+          <label>Your Name (required)<input type="text" name="name" required></label>
+          <label>Your Email (required)<input type="email" name="email" required></label>
+          <label>Subject<input type="text" name="subject"></label>
         </div>
-        <label>Your Message<textarea rows="7"></textarea></label>
+        <label>Your Message<textarea name="message" rows="7"></textarea></label>
         <button type="submit" class="btn btn-yellow btn-send">Send</button>
       </form>
     </div>
   </section>
+
+  </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
@@ -286,9 +290,9 @@
       <div>
         <h3>PRODUCTS</h3>
         <ul>
-          <li><a href="#home">Our work</a></li>
+          <li><a href="#projects">Our work</a></li>
           <li><a href="#home">Club</a></li>
-          <li><a href="#home">News</a></li>
+          <li><a href="#news">News</a></li>
           <li><a href="#home">Announcement</a></li>
         </ul>
       </div>
@@ -298,7 +302,7 @@
           <li><a href="#home">Pricing</a></li>
           <li><a href="#home">Terms</a></li>
           <li><a href="#home">Affiliates</a></li>
-          <li><a href="#home">Blog</a></li>
+          <li><a href="#news">Blog</a></li>
         </ul>
       </div>
       <div>
@@ -307,12 +311,12 @@
           <li><a href="#home">Documentation</a></li>
           <li><a href="#home">FAQs</a></li>
           <li><a href="#home">Forums</a></li>
-          <li><a href="#home">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="container">Верстка: Коробай В. М., ІП-44 · ЛР-8, варіант 29 (за зразком теми Illdy)</div>
+      <div class="container" lang="uk">Верстка: Коробай В. М., ІП-44 · ЛР-8, варіант 29 (за зразком теми Illdy)</div>
     </div>
   </footer>
 
