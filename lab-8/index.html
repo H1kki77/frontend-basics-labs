@@ -270,7 +270,7 @@
         </div>
       </div>
 
-      <form class="contact-form" action="#" onsubmit="return false;">
+      <form class="contact-form" action="#" onsubmit="this.reset(); this.querySelector('.form-success').hidden = false; return false;" oninput="this.querySelector('.form-success').hidden = true;">
         <div class="form-row">
           <label>Your Name (required)<input type="text" name="name" required></label>
           <label>Your Email (required)<input type="email" name="email" required></label>
@@ -278,6 +278,7 @@
         </div>
         <label>Your Message<textarea name="message" rows="7"></textarea></label>
         <button type="submit" class="btn btn-yellow btn-send">Send</button>
+        <p class="form-success" role="status" hidden>Thank you! Your message has been sent.</p>
       </form>
     </div>
   </section>

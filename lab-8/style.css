@@ -596,6 +596,16 @@ a {
   margin-left: auto;
 }
 
+/* повідомлення після відправки форми (атрибут hidden знімається в onsubmit) */
+.form-success {
+  margin: 20px 0 0;
+  padding: 12px 20px;
+  border-left: 3px solid var(--yellow);
+  background-color: #f8f8f8;
+  color: var(--title);
+  font-weight: 400;
+}
+
 /* ===== Footer ===== */
 .footer {
   background-color: #2a2a2a;
